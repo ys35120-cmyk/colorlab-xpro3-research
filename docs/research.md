@@ -1,5 +1,7 @@
 # Hardware observations and data formats
 
+> Historical snapshot from December 9, 2026. See the [final project summary](../README.md#english) for M43 and the [replay data](../data/m43-replay.csv) for the later per-frame tests.
+
 ## Hardware evidence
 
 | Test | Result | Evidence |
@@ -35,7 +37,7 @@ The offsets below refer to the X-Pro3 2.00 **recovery-layout RAM image**, a 66,5
 
 Use the README's offline tool to inspect the data you already have. The test color table has SHA-256 `4392c537865721c1a25ab633526c21a097120e5fb49dd00715c321c32209d3ca` and first node `[128, 8, 100, 0]`. The test CLASSIC tile has SHA-256 `2f931a557dded66abb90f31730384b33d07d2efe98162b088f3b18e7a853f055`. The synthetic identity generator is usable without any project-specific input. Synthetic tests checked all 4,096 nodes, nibble orientation in the grayscale output, and invalid-size rejection. We also ran the inspector against both retained input assets and checked their hashes.
 
-## Open questions
+## Open questions in the first round
 
 1. Find which rendering stage consumes the shared cube and whether the system can select a table for one film simulation. The observed global color change supports shared application. The observation does not resolve whether it is before or after the stock film transform.
 2. Check the LUT domain, stored-to-runtime channel order, and interpolation separately. A matched stock/custom pair with exposure, white balance, and scene fixed can determine whether the scene-level error is explained by encoding, axis order, or the transform stage. Record the on-camera simulation separately from the CLASSIC label.

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 496" width="1080" height="496" role="img" aria-labelledby="title info">
+<title id="title">同次曝光，机内 JPEG 对比 Lightroom 显影</title>
+<desc id="info">M37 与 M39 的 23 对样本。圆点表示色差中位数，竖线表示第 95 百分位。各组的场景与配置不同。</desc>
+<rect width="1080" height="496" fill="#faf9f5"/>
+<g font-family="Helvetica Neue, Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="34" y="50" font-size="29" fill="#1c302e" font-weight="650" text-anchor="start" letter-spacing="0">同帧比色</text>
+<text x="180" y="49" font-size="24" fill="#1c302e" font-weight="400" text-anchor="start" letter-spacing="0">机内 JPEG  /  Lightroom</text>
+<text x="1044" y="49" font-size="19" fill="#546863" font-weight="500" text-anchor="end" letter-spacing="0">M37   +   M39     /     23 对样本</text>
+<path d="M34 78 L1046 78" fill="none" stroke="#bac4be" stroke-width="1"/>
+<text x="34" y="113" font-size="18" fill="#546863" font-weight="400" text-anchor="start" letter-spacing="0">胶片效果</text>
+<text x="285" y="113" font-size="18" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">张数</text>
+<text x="353" y="113" font-size="18" fill="#546863" font-weight="500" text-anchor="start" letter-spacing="0">ΔE00</text>
+<circle cx="872" cy="106" r="7.5" fill="#007766"/>
+<text x="945" y="113" font-size="18" fill="#007766" font-weight="500" text-anchor="end" letter-spacing="0">中位数</text>
+<path d="M986 97 L986 115" fill="none" stroke="#b54626" stroke-width="5"/>
+<text x="1044" y="113" font-size="18" fill="#b54626" font-weight="500" text-anchor="end" letter-spacing="0">P95</text>
+<path d="M354.0 139 L354.0 437" fill="none" stroke="#a7b4ac" stroke-width="1"/>
+<text x="354.0" y="466" font-size="17" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<path d="M422.0 139 L422.0 437" fill="none" stroke="#dedfd9" stroke-width="1"/>
+<text x="422.0" y="466" font-size="17" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">1</text>
+<path d="M490.0 139 L490.0 437" fill="none" stroke="#dedfd9" stroke-width="1"/>
+<text x="490.0" y="466" font-size="17" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">2</text>
+<path d="M558.0 139 L558.0 437" fill="none" stroke="#dedfd9" stroke-width="1"/>
+<text x="558.0" y="466" font-size="17" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">3</text>
+<path d="M626.0 139 L626.0 437" fill="none" stroke="#dedfd9" stroke-width="1"/>
+<text x="626.0" y="466" font-size="17" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">4</text>
+<path d="M694.0 139 L694.0 437" fill="none" stroke="#dedfd9" stroke-width="1"/>
+<text x="694.0" y="466" font-size="17" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">5</text>
+<path d="M762.0 139 L762.0 437" fill="none" stroke="#dedfd9" stroke-width="1"/>
+<text x="762.0" y="466" font-size="17" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">6</text>
+<path d="M830.0 139 L830.0 437" fill="none" stroke="#dedfd9" stroke-width="1"/>
+<text x="830.0" y="466" font-size="17" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">7</text>
+<text x="34" y="164" font-size="21" fill="#1c302e" font-weight="500" text-anchor="start" letter-spacing="0">FORTE CHROME</text>
+<text x="285" y="164" font-size="20" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">10</text>
+<path d="M472.32 157 L653.2 157" fill="none" stroke="#92a8a0" stroke-width="4"/>
+<circle cx="472.32" cy="157" r="7.5" fill="#007766"/>
+<path d="M653.2 148 L653.2 166" fill="none" stroke="#b54626" stroke-width="5"/>
+<text x="945" y="164" font-size="22" fill="#007766" font-weight="600" text-anchor="end" letter-spacing="0">1.74</text>
+<text x="1044" y="164" font-size="22" fill="#b54626" font-weight="600" text-anchor="end" letter-spacing="0">4.40</text>
+<path d="M34 182 L1044 182" fill="none" stroke="#cdd4cc" stroke-width="1"/>
+<text x="34" y="215" font-size="21" fill="#1c302e" font-weight="500" text-anchor="start" letter-spacing="0">VISION3 250D 5207</text>
+<text x="285" y="215" font-size="20" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">2</text>
+<path d="M447.84 208 L674.28 208" fill="none" stroke="#92a8a0" stroke-width="4"/>
+<circle cx="447.84" cy="208" r="7.5" fill="#007766"/>
+<path d="M674.28 199 L674.28 217" fill="none" stroke="#b54626" stroke-width="5"/>
+<text x="945" y="215" font-size="22" fill="#007766" font-weight="600" text-anchor="end" letter-spacing="0">1.38</text>
+<text x="1044" y="215" font-size="22" fill="#b54626" font-weight="600" text-anchor="end" letter-spacing="0">4.71</text>
+<text x="34" y="266" font-size="21" fill="#1c302e" font-weight="500" text-anchor="start" letter-spacing="0">Portra 400</text>
+<text x="285" y="266" font-size="20" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">2</text>
+<path d="M587.92 259 L776.96 259" fill="none" stroke="#92a8a0" stroke-width="4"/>
+<circle cx="587.92" cy="259" r="7.5" fill="#007766"/>
+<path d="M776.96 250 L776.96 268" fill="none" stroke="#b54626" stroke-width="5"/>
+<text x="945" y="266" font-size="22" fill="#007766" font-weight="600" text-anchor="end" letter-spacing="0">3.44</text>
+<text x="1044" y="266" font-size="22" fill="#b54626" font-weight="600" text-anchor="end" letter-spacing="0">6.22</text>
+<text x="34" y="317" font-size="21" fill="#1c302e" font-weight="500" text-anchor="start" letter-spacing="0">Ektar 100</text>
+<text x="285" y="317" font-size="20" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">3</text>
+<path d="M487.28 310 L709.64 310" fill="none" stroke="#92a8a0" stroke-width="4"/>
+<circle cx="487.28" cy="310" r="7.5" fill="#007766"/>
+<path d="M709.64 301 L709.64 319" fill="none" stroke="#b54626" stroke-width="5"/>
+<text x="945" y="317" font-size="22" fill="#007766" font-weight="600" text-anchor="end" letter-spacing="0">1.96</text>
+<text x="1044" y="317" font-size="22" fill="#b54626" font-weight="600" text-anchor="end" letter-spacing="0">5.23</text>
+<text x="34" y="368" font-size="21" fill="#1c302e" font-weight="500" text-anchor="start" letter-spacing="0">Gold 200</text>
+<text x="285" y="368" font-size="20" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">3</text>
+<path d="M465.52 361 L694.68 361" fill="none" stroke="#92a8a0" stroke-width="4"/>
+<circle cx="465.52" cy="361" r="7.5" fill="#007766"/>
+<path d="M694.68 352 L694.68 370" fill="none" stroke="#b54626" stroke-width="5"/>
+<text x="945" y="368" font-size="22" fill="#007766" font-weight="600" text-anchor="end" letter-spacing="0">1.64</text>
+<text x="1044" y="368" font-size="22" fill="#b54626" font-weight="600" text-anchor="end" letter-spacing="0">5.01</text>
+<text x="34" y="419" font-size="21" fill="#1c302e" font-weight="500" text-anchor="start" letter-spacing="0">FUJICOLOR C200</text>
+<text x="285" y="419" font-size="20" fill="#546863" font-weight="400" text-anchor="middle" letter-spacing="0">3</text>
+<path d="M481.84 412 L639.6 412" fill="none" stroke="#92a8a0" stroke-width="4"/>
+<circle cx="481.84" cy="412" r="7.5" fill="#007766"/>
+<path d="M639.6 403 L639.6 421" fill="none" stroke="#b54626" stroke-width="5"/>
+<text x="945" y="419" font-size="22" fill="#007766" font-weight="600" text-anchor="end" letter-spacing="0">1.88</text>
+<text x="1044" y="419" font-size="22" fill="#b54626" font-weight="600" text-anchor="end" letter-spacing="0">4.20</text>
+<text x="34" y="466" font-size="17" fill="#546863" font-weight="400" text-anchor="start" letter-spacing="0">数值越小，越接近所选参考。</text>
+</g>
+</svg>

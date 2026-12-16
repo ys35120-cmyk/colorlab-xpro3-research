@@ -1,5 +1,7 @@
 # Related GitHub projects
 
+> This reference list covers the initial investigation. See the [project summary](../README.md#english) for the closing status.
+
 Checked 2026-12-09, China Standard Time. GitHub search covered X-Pro3 and XPro3 variants, 5207, LUT, still JPEG, firmware, recent issues and pull requests, and the active FujiMod branch. The combination of per-slot user LUT and original still JPEG remains unverified on X-Pro3 2.00 in the public upstream material we reviewed.
 
 | Lead | Scope and relevance |
