@@ -1,6 +1,6 @@
 # Related GitHub projects
 
-> This reference list covers the initial investigation. See the [project summary](../README.md#english) for the closing status.
+> This reference list covers the initial investigation. See the [project summary](../README.md#english) and the [X-T3 research archive](../xt3/README.md) for later results.
 
 Checked 2026-12-09, China Standard Time. GitHub search covered X-Pro3 and XPro3 variants, 5207, LUT, still JPEG, firmware, recent issues and pull requests, and the active FujiMod branch. The combination of per-slot user LUT and original still JPEG remains unverified on X-Pro3 2.00 in the public upstream material we reviewed.
 
@@ -15,3 +15,10 @@ Checked 2026-12-09, China Standard Time. GitHub search covered X-Pro3 and XPro3 
 | [ILFforever/fujifilm-ptp-recipes](https://github.com/ILFforever/fujifilm-ptp-recipes) | Documents reading and writing camera recipe slots C1–C7 over USB. A separate source for stock simulation and recipe metadata. |
 
 A search for current LUT results also found [kubot64/filmsim PR #29](https://github.com/kubot64/filmsim/pull/29), which compares desktop RAF conversion using CIRAWFilter, and [PCIEARIA/A6400-Extra-Menu issue #21](https://github.com/PCIEARIA/A6400-Extra-Menu/issues/21), which discusses X-Pro3 styling as a feature idea for a Sony project.
+
+
+## X-T3 follow-up
+
+[Original question](https://github.com/Yiliiiiiiii/fujifilm-xt3-r6-firmware/issues/4) · [Upstream observations](https://github.com/Yiliiiiiiii/fujifilm-xt3-r6-firmware/issues/4#issuecomment-7536769136) · [ColorLab follow-up](https://github.com/Yiliiiiiiii/fujifilm-xt3-r6-firmware/issues/4#issuecomment-7764618937)
+
+The [recovery notes](../xt3/recovery.md) separate the upstream camera tests from our local simulations. External work remains under its own terms.

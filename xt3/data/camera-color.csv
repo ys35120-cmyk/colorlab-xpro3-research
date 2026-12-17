@@ -1,0 +1,10 @@
+build,scene,dr,output,mean,median,p95,maximum
+SD19,A,400,direct,1.873,1.686,3.967,13.240
+SD20,sky,400,direct,1.873,1.970,3.197,18.213
+SD25,sky,400,reprocess,2.895,3.299,4.503,17.915
+SD26,sky,400,reprocess,1.283,1.013,3.207,20.503
+SD28,sky,400,reprocess,1.253,1.000,3.096,18.37
+SD26,leaves,400,reprocess,1.829,1.639,3.838,13.938
+SD28,leaves,400,reprocess,1.476,1.267,3.266,12.97
+SD26,orchid,400,reprocess,1.433,1.117,3.804,18.056
+SD39c,indoor,100,direct,1.5215,1.3394,3.3420,14.6788

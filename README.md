@@ -48,7 +48,11 @@ M43 用户反馈，经典 Neg. 后面直接到了 ETERNA，新增选项只剩 52
 
 机内候选 39c 的独立电脑测试则关注另一件事。选片后，色表什么时候才跟上取景？[查看首次取景、连续换片和 JPEG 的验证结果](xt3/README.md)
 
+[SD28 六色卡与真机比色](xt3/field.md) · [21 项菜单、取景与拍摄](xt3/capture.md) · [原机备份和恢复](xt3/recovery.md)
+
 ## 开源资料与交流
+
+**LumaBridge 是独立的闭源项目。** 本仓库的开源许可不涵盖 LumaBridge 的代码、资源和产品。
 
 我把原创研究笔记、脱敏测试记录和离线工具按 [MIT 许可](LICENSE) 公开。可以直接下载和研究，无需关注任何账号。仓库不提供相机固件、SD 启动包、第三方色表或个人原片。
 
@@ -64,7 +68,7 @@ python3 tools/verify_replay.py --version M45
 python3 xt3/verify.py
 ```
 
-前两条分别核对 [M43 的 230 帧](data/m43-replay.csv) 和 [M45 的 424 帧](data/m45-replay.csv)。第三条检查 X-T3 的 8 组首次输出和 144 次连续换片记录。脚本读取脱敏数据，无法替代相机测试。
+前两条分别核对 [M43 的 230 帧](data/m43-replay.csv) 和 [M45 的 424 帧](data/m45-replay.csv)。第三条检查 X-T3 的 21 项菜单、1,764 组选择组合、8 组首次输出、144 次连续换片、拍摄顺序及色差统计。脚本读取脱敏数据，无法替代相机测试。
 
 [最初的实机笔记](docs/research.zh-CN.md) · [相关开源项目](docs/related-projects.md) · [资源检查工具](tools/inspect_assets.py)
 
@@ -73,6 +77,8 @@ python3 xt3/verify.py
 ColorLab studies how film choices carry through to live view and in-camera JPEGs. [X-Pro3 M45](docs/m45.zh-CN.md) restores nine extra looks in shutter-priority and manual modes in desktop replay. SD readback passed. Camera tests are pending. The XPan crop experiment has ended.
 
 The [X-T3 study](xt3/README.md) separates SD39c camera measurements from offline 39c tests. The latter reached the full-size JPEG compression request. A completed standalone camera JPEG remains unverified.
+
+LumaBridge is a separate, closed-source project outside the scope of this license.
 
 Original reports, anonymized observations and offline tools are shared under the MIT License. Camera software, bootable packages, third-party color assets and personal photographs are excluded.
 

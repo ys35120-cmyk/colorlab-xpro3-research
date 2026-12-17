@@ -1,0 +1,5 @@
+region,sd26_mean,sd28_mean,sd28_median,sd28_p95,sd28_maximum,sd28_below_1_5_pct
+sky_frame,1.283,1.253,1.000,3.096,18.37,73.2
+sky_only,0.845,0.843,0.802,1.507,5.25,94.9
+leaves_frame,1.829,1.476,1.267,3.266,12.97,60.6
+leaves_only,1.813,1.153,1.049,2.287,10.71,76.3

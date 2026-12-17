@@ -1,0 +1,5 @@
+setting,off_1,off_2,off_3,on_1,on_2,on_3,task_changed_bytes,frame_changed_bytes,non_lut_changed_writes
+auto,302,559,557,302,559,557,0,0,0
+daylight,302,559,557,302,559,557,1,1,0
+test_3,302,711,484,302,559,557,4,7,4
+incandescent,302,383,855,302,559,557,5,9,4

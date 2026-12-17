@@ -1,0 +1,6 @@
+case,build,saved,fc_table,wakeups,width,height,main_completed,pixels_verified
+relay-pick1,39c,24,1,2,6240,4160,0,0
+relay-saved1,39c,24,1,2,6240,4160,0,0
+relay-plain1,39c,0,0,2,6240,4160,0,0
+relay-real1,R10,22,0,2,6240,4160,0,0
+repeat-pick1,39c,24,1,2,6240,4160,0,0
