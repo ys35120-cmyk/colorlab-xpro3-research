@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check timing and look identity in the public M43 desktop replay export.
+"""Check timing and look identity in the public M43 and M45 desktop replay exports.
 
 Look names in preview and stage columns stand for matched table fingerprints.
 This checks the recorded transitions, without processing photographs or firmware.
@@ -18,18 +18,21 @@ HEADER = ("run group slot selected preview frozen later later_preview jpeg "
 GROUPS = {"single", "q1", "q2", "q3", "q4", "q5"}
 
 
-def verify(path):
-    pairs = {"A": set(), "B": set()}
+def verify(path, version="M43"):
+    pasm = version == "M45"
+    column = "mode" if pasm else "run"
+    groups = {"single", "q1", "q2"} if pasm else GROUPS
+    pairs = {key: set() for key in ("PSAM" if pasm else "AB")}
     queues = defaultdict(list)
     frames = changes = singles = stages = 0
     with path.open(encoding="utf-8", newline="") as source:
         reader = csv.DictReader(source)
-        if reader.fieldnames != HEADER:
+        if reader.fieldnames != [column, *HEADER[1:]]:
             raise ValueError("unexpected replay header")
         for line, row in enumerate(reader, 2):
-            run, group, slot = row["run"], row["group"], row["slot"]
+            run, group, slot = row[column], row["group"], row["slot"]
             before, after = row["selected"], row["later"]
-            if (None in row or run not in pairs or group not in GROUPS
+            if (None in row or run not in pairs or group not in groups
                     or slot not in {"0", "1", "2"} or (before, after) not in PAIRS):
                 raise ValueError(f"line {line}: invalid record")
             for field in ("preview", "frozen", "jpeg", "stage3", "stage4", "stage7"):
@@ -51,7 +54,7 @@ def verify(path):
     for run, seen in pairs.items():
         if seen != PAIRS:
             raise ValueError(f"run {run}: incomplete 10 x 10 matrix")
-        for group in sorted(GROUPS - {"single"}):
+        for group in sorted(groups - {"single"}):
             batch = queues[run, group]
             if [event[0] for event in batch] != ["2", "0", "1"]:
                 raise ValueError(f"{run}/{group}: expected slot order 2, 0, 1")
@@ -67,13 +70,15 @@ def verify(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("csv", nargs="?", type=Path, default=DEFAULT)
+    parser.add_argument("--version", choices=("M43", "M45"), default="M43")
+    parser.add_argument("csv", nargs="?", type=Path)
     args = parser.parse_args()
     try:
-        result = verify(args.csv)
+        path = args.csv or DEFAULT.with_name(args.version.lower() + "-replay.csv")
+        result = verify(path, args.version)
     except (OSError, ValueError, csv.Error) as exc:
         parser.error(str(exc))
-    print("M43 desktop replay OK")
+    print(f"{args.version} desktop replay OK")
     print("  ".join(f"{name}={count}" for name, count in result.items()))
 
 

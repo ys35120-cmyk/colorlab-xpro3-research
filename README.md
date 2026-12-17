@@ -1,18 +1,28 @@
-# ColorLab · 富士 X-Pro3 的九种直出色彩
+# ColorLab · 富士相机的取景与直出色彩
 
-**X-Pro3 2.00 · SD 卡实验 · M43 收尾**
+按下快门后马上换一种胶片，上一张照片会保留哪种颜色？我用两台富士相机，分别检查从菜单选片、取景到 JPEG 的每一步。
 
-我最想解决的是拍照时的一件小事。取景时喜欢的颜色，按下快门后能不能留在那张 JPEG 里？哪怕我拍完马上换了另一款胶片，上一张也应该保留拍摄时的选择。
+| 机型 | 最新进展 | 资料 |
+| --- | --- | --- |
+| **X-Pro3 2.00** | M45 修正 S、M 档的九款胶片选择。电脑回放和 SD 卡回读通过，真机试拍待验证。 | [M45 记录](docs/m45.zh-CN.md) · [安装说明图](docs/m45-guide.png) |
+| **X-T3 5.11 / R10** | SD39c 有 FC 实拍比色。机内候选 39c 在电脑上走到全尺寸 JPEG 压缩启动，尚未取得无卡实机成片。 | [X-T3 专页](xt3/README.md) · [色差数据](xt3/sd39c-color.csv) |
 
-从最初几款胶片共用一张色表，到 M43 把九种扩展效果放在同一张 SD 卡上，这次研究就到这里。整个过程保留了机身原有固件。
+## X-Pro3 · 为什么 M 档只能看到 5207
 
-我也做过一版 **XPan 65:24** 宽幅实验。后来想了想，我拿起 X-Pro3，最在意的还是色彩。我已经把卡切回 M43，决定停下画幅开发。**M43 不含 XPan，ColorLab 这一阶段的开发也到此结束。**
+M43 用户反馈，经典 Neg. 后面直接到了 ETERNA，新增选项只剩 5207。我在自己的机身上也复现了这个问题。对方保留手动光圈，把快门拨盘转到 A 后，其他胶片恢复显示。
 
-[研究记录](docs/m43.zh-CN.md) · [实拍比色数据](data/color-comparisons.csv) · [电脑回放记录](data/m43-replay.csv) · [English](#english)
+**M45** 补齐了 S 和 M 两档的选片设置。电脑回放现在会等菜单筛选完成，再验证 P、S、A、M 四档下的 424 帧记录。色表和子屏图案沿用 M43。[查看测试方法和限制](docs/m45.zh-CN.md) · [下载回放数据](data/m45-replay.csv)
 
-## 九种色彩，保留原厂选择
+<details>
+<summary>展开 M45 安装说明图（仅限 X-Pro3 2.00，从 M43 更新）</summary>
 
-| M43 菜单位置 | 扩展效果 |
+![备份 M43、替换文件、组合键开机和试拍步骤](docs/m45-guide.png)
+
+</details>
+
+## X-Pro3 · 九种色彩，保留原厂选择
+
+| M43 / M45 菜单位置 | 扩展效果 |
 | --- | --- |
 | CLASSIC Neg. 后 | FORTE CHROME（FC） · NOSTALGIC Neg.（NN） · REALA ACE（RA） |
 | ETERNA / CINEMA 后 | ETERNA BLEACH BYPASS（EB） |
@@ -20,7 +30,9 @@
 
 **真机实拍和电脑验证分开记录。** 早期版本分批拍过这九款。R7 试拍时，FC、NN、RA、EB 各存下了一对 RAF 和全尺寸 JPEG。M43 将九款合到同一版，完成了电脑回放和 SD 卡回读，尚未完成九款同版的真机逐项验证。
 
-## 直出和 Lightroom 差多少
+我也试过 XPan 65:24 宽幅，后来决定把精力留给色彩，已经停止画幅开发。M43 和 M45 都不含 XPan。[M43 阶段记录](docs/m43.zh-CN.md)
+
+## X-Pro3 · 直出和 Lightroom 差多少
 
 我拿每张机内 JPEG 跟同一次曝光的 RAF 比。RAW 在 Lightroom Classic 里套用对应配置，再把两张图对齐，分别看整张照片和具体物体。
 
@@ -29,6 +41,12 @@
 最有意思的一组是 Gold 200。三张照片合在一起，色差中位数只有 **1.64**。单看绿叶却到了 **6.11**，机内的叶子更暗、颜色更浓。这也是我会把照片放大看局部的原因。
 
 图里每一行都对应特定的场景和显影配置。数值越小，表示越接近那次 Lightroom 参考。各组拍的内容不同，不能据此给胶片排名。[查看参照配置、局部差异与验证方法](docs/m43.zh-CN.md)
+
+## X-T3 · 如何判断 Forte Chrome 生效了
+
+同一张室内底片，SD39c 直出和 PROVIA 再显影的胶片字段都显示标准。逐像素比较后，直出与自制桌面 FC V2 的平均 ΔE00 为 **1.5215**，与 PROVIA 的平均 ΔE00 为 **5.2161**。这个结果只描述这一张实拍。
+
+机内候选 39c 的独立电脑测试则关注另一件事。选片后，色表什么时候才跟上取景？[查看首次取景、连续换片和 JPEG 的验证结果](xt3/README.md)
 
 ## 开源资料与交流
 
@@ -42,17 +60,21 @@
 
 ```sh
 python3 tools/verify_replay.py
+python3 tools/verify_replay.py --version M45
+python3 xt3/verify.py
 ```
 
-脚本会检查 200 组拍摄前后选择和 30 帧排队记录。试着在 CSV 副本里把一次拍摄的最后一列改成另一款胶片，再把副本路径传给脚本，就能看到它指出哪一帧用了错误的色表。
+前两条分别核对 [M43 的 230 帧](data/m43-replay.csv) 和 [M45 的 424 帧](data/m45-replay.csv)。第三条检查 X-T3 的 8 组首次输出和 144 次连续换片记录。脚本读取脱敏数据，无法替代相机测试。
 
 [最初的实机笔记](docs/research.zh-CN.md) · [相关开源项目](docs/related-projects.md) · [资源检查工具](tools/inspect_assets.py)
 
 ## English
 
-ColorLab is an independent color study for the Fujifilm X-Pro3 running firmware 2.00. M43 brings nine additional looks together on one SD card. Earlier builds were tested on the camera in separate groups. The combined M43 build passed desktop replay and SD readback. A complete nine-look camera test on M43 remains unverified.
+ColorLab studies how film choices carry through to live view and in-camera JPEGs. [X-Pro3 M45](docs/m45.zh-CN.md) restores nine extra looks in shutter-priority and manual modes in desktop replay. SD readback passed. Camera tests are pending. The XPan crop experiment has ended.
 
-I ended development with M43 and set aside the experimental XPan crop to keep the project focused on color. This repository shares the original notes, anonymized observations and offline tools under the MIT License. Camera software, bootable packages, third-party color assets and personal photographs are excluded.
+The [X-T3 study](xt3/README.md) separates SD39c camera measurements from offline 39c tests. The latter reached the full-size JPEG compression request. A completed standalone camera JPEG remains unverified.
+
+Original reports, anonymized observations and offline tools are shared under the MIT License. Camera software, bootable packages, third-party color assets and personal photographs are excluded.
 
 [Early hardware observations](docs/research.md) · [Project references](docs/related-projects.md)
 
